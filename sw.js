@@ -1,6 +1,6 @@
 // Service worker: permite instalar la app y abrirla aunque la conexión sea inestable.
 // Los datos clínicos NO se guardan aquí: se envían a Google Drive desde la app.
-const CACHE = 'fichas-v2';
+const CACHE = 'fichas-v3';
 const ARCHIVOS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png',
   'https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js'];
 
